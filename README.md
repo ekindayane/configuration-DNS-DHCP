@@ -27,11 +27,11 @@ L'infrastructure repose sur deux machines virtuelles créées avec **VirtualBox*
 
 | Technologie | Rôle |
 |:---|:----|
-| 💻 VirtualBox | Création des machines virtuelles |
-| 🐧 Ubuntu Desktop | Serveur DNS et DHCP |
-| 🖥️ Windows 10 | Client |
-| 🌍 BIND9 | Service DNS |
-| 📡 ISC DHCP Server | Service DHCP |
+|  VirtualBox | Création des machines virtuelles |
+|  Ubuntu Desktop | Serveur DNS et DHCP |
+|  Windows 10 | Client |
+|  BIND9 | Service DNS |
+|  ISC DHCP Server | Service DHCP |
 
 ---
 
@@ -87,11 +87,11 @@ Ce choix permet :
 
 ## 🚀 Perspectives
 
-- ➕ Ajouter plusieurs clients ;
-- 🌐 Déployer un serveur web ;
-- 🛡️ Renforcer la sécurité avec un pare-feu ;
-- 🔄 Migrer vers Ubuntu Server.
--    Segmenter le réseau.
+-  Ajouter plusieurs clients ;
+-  Déployer un serveur web ;
+-  Renforcer la sécurité avec un pare-feu ;
+-  Migrer vers Ubuntu Server.
+-  Segmenter le réseau.
 
 
 
