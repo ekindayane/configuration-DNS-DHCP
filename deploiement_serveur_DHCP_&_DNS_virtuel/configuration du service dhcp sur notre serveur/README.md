@@ -54,7 +54,6 @@ Il offre plusieurs fonctionnalités :
 - attribution dynamique des adresses IP ;
 - réservation d'adresses ;
 - distribution des paramètres réseau ;
-- gestion des baux DHCP ;
 - administration centralisée des clients.
 
 ---
